@@ -23,8 +23,7 @@ Prerequisites & Installation
 
 1. Ensure R (version ≥ 4.2.0) and RStudio (optional) are installed on your system.
 2. Clone this repository:bash
-git clone https://github.com/your-username/your-repository-name.git
-cd your-repository-name
+git clone https://github.com/katewadbharathi-max/Autophagy--II.git
 Use code with caution.
 3. Install the required CRAN and Bioconductor packages in your R console:r
 # CRAN packages
